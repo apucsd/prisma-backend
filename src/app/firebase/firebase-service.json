@@ -1,0 +1,13 @@
+{
+    "type": "test",
+    "project_id": "test",
+    "private_key_id": "test",
+    "private_key": "test",
+    "client_email": "test",
+    "client_id": "test",
+    "auth_uri": "https://test.com/o/oauth2/auth",
+    "token_uri": "https://test.com/token",
+    "auth_provider_x509_cert_url": "https://test.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://test.com/robot/v1/metadata/x509/test",
+    "universe_domain": "test.com"
+}

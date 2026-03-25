@@ -1,0 +1,5 @@
+{
+    "cSpell.words": ["qmatic", "SUPERADMIN"],
+    "appService.defaultWebAppToDeploy": "/subscriptions/02c1ecfc-171d-4534-bce9-d140fe442458/resourceGroups/sharek-app-qatar/providers/Microsoft.Web/sites/sharek-app-qatar",
+    "appService.deploySubpath": "."
+}
